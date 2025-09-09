@@ -1,0 +1,252 @@
+li{
+    display: inline-block;
+    color: white;
+    font-size: 16px;
+    margin-right: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+nav{
+    background-color: rgb(129,85,3);
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 36%;
+}
+.contato{
+    text-align: left;
+    font-size: 20px;
+}
+.contato h1{
+    color: rgb(186,123,6);
+    font-weight: bold;
+}
+.titulo{
+    color: rgb(151,123,72);
+    font-size: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.titulo1{
+    color: rgb(151,123,72);
+    font-size: 30px;
+    padding-top: 1%;
+    padding-bottom: 50px;
+}
+.titulo2{
+    color: rgb(151,123,72);
+    font-size: 15px;
+    padding-bottom: 1%;
+}
+.titulo3{
+    color: white;
+    font-size: 25px;
+    padding-bottom: 1%;
+    margin-top: 9%;
+    margin-bottom: 3%;
+}
+.titulo4{
+    color: white;
+    font-size: 25px;
+    margin-bottom: 3%;
+}
+.ultra div{
+    background-color: white;
+    border: 10px solid rgba(128, 128, 128, 0.209);
+    border-radius: 20px;
+}
+.ultra1 div{
+    background-color: white;
+    border: 10px solid rgba(128, 128, 128, 0.209);
+    border-radius: 20px;
+    width: 24%;
+}
+.ultra1{
+    box-sizing: border-box;
+    margin-left: 25%;
+}
+main div{
+    line-height: 22px;
+}
+.a1{
+    background-color: rgba(255, 255, 0, 0.057);
+}
+.a2{
+    background-color: rgba(128, 73, 0, 0.358);
+}
+.a3{
+    background-color: rgba(128, 73, 0, 0.498);
+}
+button{
+    width: 40%;
+    height: 40%;
+    border-radius: 5px;
+    border: none;
+    margin-top: 2%;
+}
+body{
+    background-color: rgba(128, 128, 128, 0.209);
+}
+.a4{
+    font-size: 20px;
+}
+.nor{
+    font-size: 20px;
+    font-weight:600;
+    padding-top: 9%;
+    margin-bottom: 0.5%;
+}
+.hj{
+    margin-top: 2%;
+}
+.hj1{
+    margin-top: 4%;
+}
+.cop{
+    width: 63%;
+}
+.li{
+    color: black;
+    display: inline-block;
+    font-size: 15px;
+}
+.kl div{
+    height: 400px;
+}
+.pl div{
+    margin-bottom: 1.5%;
+    box-sizing: border-box;
+}
+.sh h1{
+    font-weight: bolder;
+    color: rgb(157, 113, 33);
+}
+.fg{
+    background: linear-gradient(34deg,rgba(196, 134, 0, 1) 48%, rgba(255, 255, 255, 1) 100%);
+}
+.gk{
+    background-image: url(../imagem/img1.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk2{
+    background-image: url(../imagem/img2.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk3{
+    background-image: url(../imagem/img3.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk4{
+    background-image: url(../imagem/img4.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk5{
+    background-image: url(../imagem/img5.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk6{
+    background-image: url(../imagem/img6.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk7{
+    background-image: url(../imagem/img7.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk8{
+    background-image: url(../imagem/img8.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk9{
+    background-image: url(../imagem/img9.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk10{
+    background-image: url(../imagem/img10.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk11{
+    background-image: url(../imagem/img11.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk12{
+    background-image: url(../imagem/img12.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk13{
+    background-image: url(../imagem/img13.jpg);
+    background-size: cover;
+    height: 250px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.longo input[type="submit"]{
+    margin-top: 33%;
+    width: 40%;
+    height: 12%;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    background-color: rgb(151,123,72);
+}
+.longo{
+    color: white;
+}
+.gl1{
+    background-image: url(../imagem/cora.jpg);
+    color: white;
+    background-size: cover;
+    height: 150px;
+}
+.gl2{
+    background-image: url(../imagem/fotodada.png);
+    color: white;
+    background-size: cover;
+    height: 150px;
+}
+.gl3{
+    background-image: url(../imagem/leucemia-2-1.jpg);
+    color: white;
+    background-size: cover;
+    height: 150px;
+}
+.hk{
+    padding-top: 30%;
+}
+.jj input[type="submit"]{
+    width: 6%;
+    margin-left: 15%;
+    color: white;
+    border: none;
+    height: 20px;
+    background-color: rgb(151,123,72);
+}
+.jkj input[type="submit"]{
+    background-color: rgb(151,123,72);
+    color: white;
+    border: none;
+    width: 39%;
+    height: 10%;
+    border-radius: 7px;
+}
